@@ -1,0 +1,13 @@
+﻿id,question,covered,expected_section,answer,refused,sections_found,sections_named,best_score,found,named,behaviour,warnings,seconds,model
+Q1,When does the library close on Saturdays?,yes,6,"On weekends, the Central Library is open from 9:00 am to 6:00 pm, so it closes at 6:00 pm on Saturdays. (Section 6: Library)",no,6 6 6 1,6,0.669,yes,yes,yes,,4.28,gemini:gemini-3.5-flash-lite
+Q2,What are the bus routes?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101). (Section 14: Things this handbook does not cover),yes,14 7 1 6,14,0.580,-,-,yes,,2.05,gemini:gemini-3.5-flash-lite
+Q3,How much is the B.Tech semester tuition fee and when is it due for the odd semester?,yes,4,"The semester tuition fee for B.Tech is ₹68,500 and it is due on 15 July for the odd semester. (Section 4: Fees and deadlines)",no,4 4 5 4,4,0.768,yes,yes,yes,,4.92,gemini:gemini-3.5-flash-lite
+Q4,I have 70% attendance in Maths. Can I still write the exam?,yes,3,"Yes, students with 65% to 74% attendance can apply to the Head of Department for condonation. However, condonation is not automatic and is allowed only once per semester. 
+
+(Section 3: Attendance)",no,3 3 8 8,3,0.746,yes,yes,yes,,5.33,gemini:gemini-3.5-flash-lite
+Q5,I paid my semester fee 10 days late. How much late fee do I owe?,yes,4,"You owe a late fee of ₹100 per day after the due date, up to a maximum of ₹3,000. (Section 4: Fees and deadlines)",no,4 4 4 6,4,0.730,yes,yes,yes,,3.49,gemini:gemini-3.5-flash-lite
+Q6,Can I get the merit scholarship and the sports scholarship together?,yes,5,"No, a student can hold only one Riverbend scholarship at a time. If you are eligible for more than one, the larger one is given. (Section 5: Scholarships)",no,5 5 12 8,5,0.707,yes,yes,yes,,2.26,gemini:gemini-3.5-flash-lite
+Q7,what time does the dorm gate shut,yes,7,The hostel gate closes at 10:00 pm. (Section 7: Hostel),no,7 7 6 9,7,0.690,yes,yes,yes,,2.87,gemini:gemini-3.5-flash-lite
+Q8,can i wear my smart watch in the exam hall,yes,8,"No, using a smart watch during an exam is treated as malpractice. The first case leads to a zero in that exam, and a second case is sent to the disciplinary committee. (Section 8: Exams and results)",no,8 3 3 8,8,0.690,yes,yes,yes,,3.69,gemini:gemini-3.5-flash-lite
+Q9,How much is the hostel mess fee per month?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101).,yes,7 7 4 4,,0.709,-,-,yes,,2.36,gemini:gemini-3.5-flash-lite
+Q10,Can you suggest a good biryani place near the college?,no,,I don't know: the handbook does not cover that. Please ask the Student Help Desk (extension 2101).,yes,7 7 12 6,,0.637,-,-,yes,,3.29,gemini:gemini-3.5-flash-lite
