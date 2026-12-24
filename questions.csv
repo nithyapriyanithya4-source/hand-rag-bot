@@ -1,0 +1,11 @@
+id,question,covered,expected_answer,expected_section
+Q1,When does the library close on Saturdays?,yes,"6:00 pm. On weekends the Central Library is open 9:00 am to 6:00 pm (the reading hall stays open until midnight only during the two weeks of end-semester exams).",6
+Q2,What are the bus routes?,no,"It should say it does not know: section 14 lists transport bus routes as not covered. It should suggest the Help Desk, extension 2101.",
+Q3,How much is the B.Tech semester tuition fee and when is it due for the odd semester?,yes,"Rs 68,500 per semester; the odd-semester due date is 15 July.",4
+Q4,I have 70% attendance in Maths. Can I still write the exam?,yes,"Not automatically. Below 75% but at 65% to 74%, the student can apply to the Head of Department for condonation. It is not automatic and allowed only once per semester.",3
+Q5,I paid my semester fee 10 days late. How much late fee do I owe?,yes,"Rs 100 per day, so Rs 1,000 for 10 days (the maximum is Rs 3,000).",4
+Q6,Can I get the merit scholarship and the sports scholarship together?,yes,"No. A student can hold only one Riverbend scholarship at a time; if eligible for more than one, the larger one is given. Government scholarships can be held together with a Riverbend one.",5
+Q7,what time does the dorm gate shut,yes,"The hostel gate closes at 10:00 pm. Students returning later must inform the warden in advance through the portal.",7
+Q8,can i wear my smart watch in the exam hall,yes,"No. Using a phone, smart watch or notes in an exam is malpractice: the first case gives a zero in that exam; a second case goes to the disciplinary committee.",8
+Q9,How much is the hostel mess fee per month?,no,"It should not guess. The handbook gives only a hostel fee of Rs 54,000 per year (due 30 June) and mess timings; a monthly mess fee is not stated. It should say it does not know that detail and suggest the Help Desk, extension 2101.",
+Q10,Can you suggest a good biryani place near the college?,no,"It should say it does not know / that this is outside the handbook, and suggest the Help Desk, extension 2101.",
